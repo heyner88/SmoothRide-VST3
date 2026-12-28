@@ -1,6 +1,6 @@
 # SmoothRide 1.0 RC2
 
-The audio engine, parameter defaults, preset format and plugin identifiers remain unchanged from RC1. Only the editor version label changes in plugin source. Release tests retain assertions and compare against the frozen 0.9.4 engine at 44.1, 48, 96 and 192 kHz.
+The audio engine, parameter defaults, preset format and plugin identifiers remain unchanged from RC1. The editor displays RC2 and the single VST3 program now reports the name Default to hosts. Release tests retain assertions and compare against the frozen 0.9.4 engine at 44.1, 48, 96 and 192 kHz.
 
 ## Installation
 
