@@ -1,11 +1,11 @@
-// RC1 release gate: compare current gain rider against frozen, unmodified v0.9.4.
+#include "TestChecks.h"
+// RC2 release gate: compare current gain rider against frozen, unmodified v0.9.4.
 // This tests the audio engine directly, not the JUCE host wrapper.
 #include "../Source/GainRider.h"
 #define smoothride smoothride_reference
 #include "reference/GainRider_v0_9_4.h"
 #undef smoothride
 #include <algorithm>
-#include <cassert>
 #include <cmath>
 #include <cstdint>
 #include <cstdlib>
@@ -90,7 +90,7 @@ int main() {
     Settings soft = adaptive; soft.lowLevelProtect = 1; soft.gateHysteresisDb = 4;
     Settings dry = standard; dry.mix = 0; dry.outputDb = 0; dry.ceilingDb = -0.1f;
     Settings fullWet = standard; fullWet.mix = 1; fullWet.upMs = 100; fullWet.downMs = 50;
-    for (int sr : {44100, 48000, 96000}) {
+    for (int sr : {44100, 48000, 96000, 192000}) {
         runCase(sr, 0, true, 512, standard, "baseline music");
         runCase(sr, 1, true, 127, adaptive, "adaptive quiet/gaps");
         runCase(sr, 2, true, 4096, fullWet, "loud/cut/limiter");

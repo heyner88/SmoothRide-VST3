@@ -1,0 +1,6 @@
+/build/
+/build-tests/
+/dist/
+/JUCE/
+/pluginval-reports/
+*.vst3

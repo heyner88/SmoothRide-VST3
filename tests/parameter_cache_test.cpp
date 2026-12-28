@@ -1,7 +1,7 @@
+#include "TestChecks.h"
 #include "../Source/ParameterCache.h"
 #include <array>
 #include <atomic>
-#include <cassert>
 #include <cstring>
 #include <iostream>
 

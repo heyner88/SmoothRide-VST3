@@ -1,0 +1,41 @@
+Windows x64, Zig 0.14.1 c++ -std=c++17 -O2 -DNDEBUG, standalone tests
+PASS baseline music 44100 Hz stereo block=512
+PASS adaptive quiet/gaps 44100 Hz stereo block=127
+PASS loud/cut/limiter 44100 Hz stereo block=4096
+PASS soft floor mono 44100 Hz mono block=257
+PASS noise guard mono 44100 Hz mono block=512
+PASS dry mix 44100 Hz stereo block=1024
+PASS baseline music 48000 Hz stereo block=512
+PASS adaptive quiet/gaps 48000 Hz stereo block=127
+PASS loud/cut/limiter 48000 Hz stereo block=4096
+PASS soft floor mono 48000 Hz mono block=257
+PASS noise guard mono 48000 Hz mono block=512
+PASS dry mix 48000 Hz stereo block=1024
+PASS baseline music 96000 Hz stereo block=512
+PASS adaptive quiet/gaps 96000 Hz stereo block=127
+PASS loud/cut/limiter 96000 Hz stereo block=4096
+PASS soft floor mono 96000 Hz mono block=257
+PASS noise guard mono 96000 Hz mono block=512
+PASS dry mix 96000 Hz stereo block=1024
+PASS baseline music 192000 Hz stereo block=512
+PASS adaptive quiet/gaps 192000 Hz stereo block=127
+PASS loud/cut/limiter 192000 Hz stereo block=4096
+PASS soft floor mono 192000 Hz mono block=257
+PASS noise guard mono 192000 Hz mono block=512
+PASS dry mix 192000 Hz stereo block=1024
+PASS v0.9.4 audio parity (sample-exact)
+PASS stereo linked, sample ceiling, finite
+PASS silence unchanged
+PASS dry unity
+PASS max boost limit and detector telemetry
+PASS max cut limit and requested-gain telemetry
+PASS below-floor status
+PASS soft floor reduces low-level boost
+PASS hysteresis exit threshold
+PASS adaptive quiet program and manual compatibility
+PASS adaptive silence cutoff
+PASS noise guard bypass in manual mode
+PASS experimental guard blocks long steady quiet program
+Parameter cache regression passed
+Performance telemetry tests passed
+Preset workflow policy tests passed

@@ -1,5 +1,5 @@
+#include "TestChecks.h"
 #include "../Source/PerformanceTelemetry.h"
-#include <cassert>
 #include <cmath>
 #include <iostream>
 static void testSpikeEventSnapshots() {

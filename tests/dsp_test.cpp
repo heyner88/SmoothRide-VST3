@@ -1,5 +1,5 @@
+#include "TestChecks.h"
 #include "../Source/GainRider.h"
-#include <cassert>
 #include <cmath>
 #include <iostream>
 #include <vector>

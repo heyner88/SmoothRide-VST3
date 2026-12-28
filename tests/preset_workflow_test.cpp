@@ -1,6 +1,6 @@
+#include "TestChecks.h"
 #include "../Source/PresetWorkflowPolicy.h"
 #include <array>
-#include <cassert>
 #include <iostream>
 #include <string>
 
