@@ -20,10 +20,19 @@ jobs:
         shell: pwsh
         run: ./build-windows.ps1
 
+      - name: Extract pluginval on Windows
+        shell: pwsh
+        run: |
+          $url = 'https://github.com/Tracktion/pluginval/releases/download/v2.0.0-beta3/pluginval_Windows.zip'
+          Invoke-WebRequest -Uri $url -OutFile pluginval.zip
+          Expand-Archive -LiteralPath pluginval.zip -DestinationPath tools/pluginval
+          if (!(Test-Path tools/pluginval/pluginval.exe)) { throw 'Missing pluginval.exe' }
+
       - name: Validate VST3 with pluginval
         id: pluginval
         uses: Tracktion/pluginval/validate@0b11c6697c776354fcd1fddf356d9e75056276dd
         with:
+          pluginval-path: tools/pluginval/pluginval.exe
           plugins: build/SmoothRide_artefacts/Release/VST3/SmoothRide.vst3
           strictness-level: 5
           report-dir: pluginval-reports
